@@ -1,0 +1,51 @@
+        /* 1. Body Styling - Yeh pure page ka background aur layout set karega */
+        body {
+            background-color: #16ded7; /* Page ke piche ka halka grey rang */
+            font-family: ; /* Text ka style */
+            display: flex; /* Card ko center mein laane ke liye flexbox ka use */
+            justify-content: center;
+            align-items: center;
+    
+
+            height: 100vh; /* Pure screen ki height cover karne ke liye */
+            margin: 0;
+        }
+
+        /* 2. Card Design - HTML wale box (div) ki styling */
+        .profile-card {
+            background-color: rgb(32, 1, 44); /* Card ka rang safed */
+            padding: 30px; /* Card ke andar ki khali jagah (Box Model) */
+            border-radius: 2em; /* Card ke kono (corners) ko gol karne ke liye */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 1); /* Card ke piche halki si shadow (parchai) */
+            text-align: center; /* Card ke andar ka sab text center mein aaye */
+            width: 400px; /* Card ki chaudai */
+        }
+            
+        /* 3. Heading Styling */
+        .profile-card h1 {
+            color: #e39e9e; /* Heading ka neela rang */
+            margin-bottom: 10px; /* Heading ke niche thodi jagah chhodne ke liye */
+        }
+
+        /* 4. Paragraph Styling */
+        .profile-card p {
+            color: #c1cad8; /* Text ka dark grey rang */
+            line-height: 1.9; /* Do lines ke beech ka gap */
+            margin-bottom: 20px;
+        }
+
+        /* 5. Button Styling */
+        .btn {
+            background-color: #574283; /* Button ka hara rang */
+            color: rgb(19, 193, 69); /* Button ke andar likhe text ka rang */
+            padding: 10px 20px; /* Button ke andar upar-niche 10px aur daye-baye 20px ki jagah */
+            text-decoration: none; /* Link ke niche aane wali line (underline) hatane ke liye */
+            border-radius: 6px; /* Button ke edges gol karne ke liye */
+            font-weight: bold; /* Button ka text mota (bold) karne ke liye */
+            display: inline-block;
+        }
+
+        /* 6. Button Hover Effect (Jab mouse button par jaye) */
+        .btn:hover {
+            background-color: #000000; /* Mouse le jane par button ka rang thoda dark ho jayega */
+        }
